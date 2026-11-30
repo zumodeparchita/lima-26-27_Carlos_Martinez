@@ -54,23 +54,27 @@ body {
     object-fit: cover;
 }
 
-.acciones{
+.acciones {
     position: absolute;
-    
+    top: 12px;
+    right: 12px;
 }
-button{
-    color: black;
-    background-color: white;
+
+.acciones button {
+    width: 30px;
+    height: 30px;
+    margin-left: 5px;
+
     border: none;
     border-radius: 50%;
-    height: 1.5em;
+    background: white;
+    color: #293747;
+    cursor: pointer;
 }
-button:hover{
+
+.acciones button:hover {
+    background: #2563c9;
     color: white;
-    background-color: #2563c9;
-    border: none;
-    border-radius: 50%;
-    height: 1.5em;
 }
 
 /* INFORMACIÓN */
