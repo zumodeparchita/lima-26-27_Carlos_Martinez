@@ -1,4 +1,3 @@
-
 /* ESTILOS GENERALES */
 
 * {
@@ -20,7 +19,6 @@ body {
 .menu {
     width: 250px;
     padding: 25px 15px;
-    position: relative;
     background: #243247;
     border-radius: 12px;
 }
@@ -42,11 +40,17 @@ body {
 .menu li {
     margin-bottom: 8px;
     border-radius: 7px;
-   
+    position: relative;
     background: #304159;
     transition: background-color 0.2s;
 }
-
+.menu li:hover {
+    left: 10px;
+    background-color: #3b82d6;
+}
+.menu li.activo{
+    background-color: #2563c9;
+}
 .menu a {
     display: block;
     padding: 13px 15px;
@@ -54,5 +58,3 @@ body {
     color: #dce5f1;
     text-decoration: none;
 }
-
-

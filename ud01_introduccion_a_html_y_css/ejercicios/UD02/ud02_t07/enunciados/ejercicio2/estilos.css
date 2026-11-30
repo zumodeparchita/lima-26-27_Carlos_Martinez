@@ -1,4 +1,3 @@
-
 /* ESTILOS GENERALES */
 
 * {
@@ -36,7 +35,7 @@ body {
 .tarjeta {
     display: inline-block;
     min-width: 0;
-
+    position: relative;
     overflow: hidden;
     background: white;
     border-radius: 12px;
@@ -44,7 +43,7 @@ body {
     width: calc((100% - 5rem) / 3);
 }
 
-.tarjeta + .tarjeta{
+.tarjeta+.tarjeta {
     margin-left: 2rem;
 }
 
@@ -53,6 +52,25 @@ body {
     width: 100%;
     height: 200px;
     object-fit: cover;
+}
+
+.acciones{
+    position: absolute;
+    
+}
+button{
+    color: black;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    height: 1.5em;
+}
+button:hover{
+    color: white;
+    background-color: #2563c9;
+    border: none;
+    border-radius: 50%;
+    height: 1.5em;
 }
 
 /* INFORMACIÓN */
@@ -71,5 +89,3 @@ body {
     color: #718096;
     font-size: 14px;
 }
-
-
