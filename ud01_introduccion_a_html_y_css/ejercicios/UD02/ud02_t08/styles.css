@@ -1,0 +1,44 @@
+nav {
+    width: 180px;
+
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    background-color: #f4f4f4;
+    border: 1px solid grey;
+}
+
+a {
+    display: block;
+    padding: 0.25rem 0.5rem;
+    height: 2em;
+    line-height: 2em;
+    color: #333;
+    text-decoration: none;
+}
+
+a:hover {
+    background: rgb(224, 255, 255);
+    color: dodgerblue;
+}
+
+ul>li {
+    position: relative;
+}
+
+ul>li>ul {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 180px;
+    display: none;
+}
+
+ul>li:hover>ul {
+    display: block;
+}

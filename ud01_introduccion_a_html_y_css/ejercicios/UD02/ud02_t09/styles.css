@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    margin: 0;
+    display: block;
+    text-align: center;
+}
+
+.parallax>p {
+    position: absolute;
+    bottom: 2em;
+    left: 46%;
+    color: white;
+    font-weight: bold;
+    font-size: 2em;
+}
+
+.corte>p {
+    position: absolute;
+    top: 2em;
+    left: 42%;
+    color: white;
+    font-weight: bold;
+    font-size: 2em;
+}
+
+section {
+    height: 100vh;
+}
+
+.parallax {
+    /**/
+    position: relative;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+
+.corte {
+    background: linear-gradient(135deg, red 0%, blue 100%);
+    position: relative;
+}
+
+
+.fondo1 {
+    background-image: url(https://picsum.photos/1920/760);
+}
+
+.fondo2 {
+    background-image: url(https://picsum.photos/1920/761);
+}
+
+.fondo3 {
+    background-image: url(https://picsum.photos/1920/762);
+}
