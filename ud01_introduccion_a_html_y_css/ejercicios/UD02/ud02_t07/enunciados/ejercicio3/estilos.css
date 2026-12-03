@@ -73,6 +73,25 @@ footer a {
     color: #a9d0ff;
 }
 
+.navegacion-flotante{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+.navegacion-flotante a{
+    display: block;
+    margin-top: 0.5em;
+    background: #2864a8;
+
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    line-height: 40px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
 
 html {
     /* Hace scroll suavemente en la página */

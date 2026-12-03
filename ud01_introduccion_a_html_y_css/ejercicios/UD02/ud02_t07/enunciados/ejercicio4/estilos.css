@@ -30,6 +30,7 @@ body {
     background: white;
     border-radius: 14px;
     box-shadow: 0 8px 30px #00000018;
+    position: relative;
 
     /* TODO: establecer el contexto de posicionamiento */
 }
@@ -94,6 +95,23 @@ body {
     text-align: center;
     text-decoration: none;
     font-weight: bold;
+}
+
+.acciones{
+    position: absolute;
+    left: 105%;
+    top: 0;
+ 
+}
+.acciones button{
+    margin-top: 0.5em;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 3px lightgray;
+    background: white;
+    border: none;
+    font-size: 18px;
 }
 
 
