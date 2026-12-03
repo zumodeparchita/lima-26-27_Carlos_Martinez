@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -12,7 +12,7 @@
 
 <body>
     <header>
-        <p>LUNES, 28 DE NOVIEMBRE DEL 2026</p>
+        <p>LUNES, 28 DE NOVIEMBRE DE 2026</p>
         <h1>El Heraldo de Maceda</h1>
         <p><i>La actualidad, más cerca de lo que parece</i></p>
     </header>
@@ -28,7 +28,7 @@
     </nav>
     <main>
         <article>
-            <p>EN PORTADA</p>
+            <p class="seccion">EN PORTADA</p>
             <h2>La ciudad recupera sus espacios públicos con un ambicioso plan de renovación</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda officiis animi distinctio autem minus,
                 omnis et eius quae, maxime iste placeat, suscipit blanditiis eveniet pariatur doloribus porro laudantium
@@ -38,8 +38,10 @@
                 earum facilis!</p>
             <figure>
                 <img src="https://picsum.photos/800/400" alt="imagen1">
-                <figcaption class="caption1">Las actualizaciones comenzarán...</figcaption>
-                <figcaption class="caption2">Foto: Redacción</figcaption>
+                <figcaption>
+                    <span>Las actualizaciones comenzarán...</span>
+                    <span>Foto: Redacción</span>
+                </figcaption>
             </figure>
 
             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus harum sunt mollitia quis? Quidem
@@ -69,9 +71,9 @@
         </article>
 
         <article>
-            <p>LOCAL</p>
+            <p class="seccion">LOCAL</p>
             <h2>Los mercados municipales amplían sus horarios de apertura</h2>
-            <figure>
+            <figure class="img-izquierda">
                 <img src="https://picsum.photos/300/200" alt="imagen2">
             </figure>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas quidem iusto sequi veniam rerum illo
@@ -96,10 +98,10 @@
         </article>
 
         <article>
-            <p>SOCIEDAD</p>
+            <p class="seccion">SOCIEDAD</p>
             <h2>Una nueva iniciativa acerca la ciencia a los centros educativos</h2>
-            <figure>
-                <img src="https://picsum.photos/301/200" alt="imagen2">
+            <figure class="img-derecha">
+                <img src="https://picsum.photos/301/200" alt="imagen3">
             </figure>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi fugiat nisi incidunt fuga reiciendis quo
                 amet, voluptatem explicabo rerum maxime magni magnam eaque accusantium ut accusamus, alias perspiciatis
@@ -126,7 +128,7 @@
             <hr>
         </article>
         <article>
-            <p>CULTURA</p>
+            <p class="seccion">CULTURA</p>
             <h2>El festival de otoño anuncia su programación definitiva</h2>
             <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam perferendis repellendus numquam
                 voluptatibus omnis, deleniti sint quas, alias, minus enim temporibus earum quod explicabo quam unde
@@ -161,7 +163,7 @@
             <hr>
         </article>
         <article>
-            <p>ECONOMÍA</p>
+            <p class="seccion">ECONOMÍA</p>
             <h2>El comercio local afronta una campaña navideña con expectativas positivas</h2>
 
             <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur natus velit impedit a illo expedita
@@ -169,6 +171,7 @@
                 totam, ab voluptatibus.</p>
 
             <table>
+                <caption>Previsión de ventas por sectores</caption>
                 <thead>
                     <tr>
                         <th>Sector</th>
@@ -198,7 +201,7 @@
             <hr>
         </article>
         <article>
-            <p>DEPORTES</p>
+            <p class="seccion">DEPORTES</p>
             <h2>El equipo local prepara una semana decisiva antes del próximo encuentro</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae asperiores temporibus sint modi
                 explicabo minima labore, mollitia repudiandae, eaque fugit deleniti, est voluptas delectus facilis
