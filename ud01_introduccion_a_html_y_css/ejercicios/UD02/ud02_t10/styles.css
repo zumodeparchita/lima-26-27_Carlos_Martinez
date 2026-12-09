@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+}
+header {
+    background-color: #202C36;
+    color: white;
+    text-align: center;
+}
+
+.enlaces {
+    background-color: #A52C2C;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 0;
+}
+li a{
+    text-decoration: none;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif    ;
+}
+header > p{
+margin: 0;
+}
+.fecha {
+    font-size: 0.8em;
+    padding: 1.2em;
+}
+.actualidad {
+    font-size: 0.8em;
+    padding: 1em;
+    display: block;
+}
+header > h1{
+    margin: 0 ;
+    font-size: 2.5em;
+    font-weight: 100;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
