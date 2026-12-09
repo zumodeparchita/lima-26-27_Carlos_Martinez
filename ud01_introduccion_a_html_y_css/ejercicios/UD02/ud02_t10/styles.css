@@ -1,6 +1,15 @@
-*{
+* {
     box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+}
+
+html {
+    margin: 0;
+}
+
 header {
     background-color: #202C36;
     color: white;
@@ -11,30 +20,126 @@ header {
     background-color: #A52C2C;
     color: white;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
+    gap: 50px;
     list-style: none;
     margin: 0;
+    padding: 0.8em;
+    font-size: 0.7em;
+    font-weight: bold;
 }
-li a{
+
+li a {
     text-decoration: none;
     color: white;
-    font-family: Verdana, Geneva, Tahoma, sans-serif    ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
-header > p{
-margin: 0;
+
+header>p {
+    margin: 0;
 }
+
 .fecha {
-    font-size: 0.8em;
+    font-size: 0.9em;
     padding: 1.2em;
+    font-family: monospace;
 }
+
 .actualidad {
-    font-size: 0.8em;
+    font-size: 0.9em;
     padding: 1em;
     display: block;
 }
-header > h1{
-    margin: 0 ;
+
+header>h1 {
+    margin: 0;
     font-size: 2.5em;
     font-weight: 100;
     font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+main,
+footer {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.seccion {
+    color: #A52C2C;
+    font-weight: bold;
+    font-size: 0.8em;
+}
+
+.en-portada h2 {
+    font-size: 2em;
+}
+
+main h2 {
+    margin: 0;
+}
+
+.primera-imagen {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.primera-imagen>figcaption {
+    width: 950px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hr-principal {
+    border: 1.5px solid darkgray;
+    margin-bottom: 3em;
+}
+
+.img-izquierda {
+    margin: 1em 1em 0 0;
+    float: left;
+}
+
+.img-derecha {
+    margin: 0;
+    float: right;
+}
+
+hr {
+    margin: 2em 0 1em;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.8em;
+}
+
+.tabla caption {
+    text-align: left;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+
+.tabla th {
+    background-color: #eeeeee;
+    text-align: left;
+    padding: 12px;
+}
+
+.tabla td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.footer{
+    border: 1px solid darkgray;
+}
+footer > p {
+    display: block;
+    text-align: center;
+    font-size: 0.7em;
+    padding-top: 1em;
 }
