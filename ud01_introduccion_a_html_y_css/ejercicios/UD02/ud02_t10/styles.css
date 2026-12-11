@@ -21,19 +21,24 @@ header {
     color: white;
     display: flex;
     justify-content: center;
-    gap: 50px;
     list-style: none;
     margin: 0;
-    padding: 0.8em;
     font-size: 0.7em;
     font-weight: bold;
 }
 
-li a {
+nav ul li a {
+    display: block;
     text-decoration: none;
     color: white;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0.7em 2em;
 }
+
+nav ul li a:hover {
+    background-color: #832323;
+}
+
 
 header>p {
     margin: 0;
@@ -58,9 +63,13 @@ header>h1 {
     font-family: Georgia, 'Times New Roman', Times, serif
 }
 
+
 main,
 footer {
-    width: 1000px;
+    max-width: 1000px;
+    min-width: 600px;
+    width: 80%;
+    text-align: justify;
     margin: 0 auto;
 }
 
@@ -80,15 +89,24 @@ main h2 {
 
 .primera-imagen {
     margin: 0;
+    height: 400px;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    overflow: hidden;
 }
 
+.primera-imagen img {
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
 .primera-imagen>figcaption {
-    width: 950px;
+    color: #333;
+    width: 1000px;
     display: flex;
     justify-content: space-between;
+    font-size: 0.65rem;
 }
 
 .hr-principal {
@@ -133,11 +151,14 @@ hr {
     padding: 12px;
     border-bottom: 1px solid #dddddd;
 }
-
-.footer{
+footer{
+    text-align: center;
+}
+.footer {
     border: 1px solid darkgray;
 }
-footer > p {
+
+footer>p {
     display: block;
     text-align: center;
     font-size: 0.7em;
