@@ -1,10 +1,22 @@
-article{
+body{
     display: flex;
-    flex: 1;
+    justify-content: center;
+}
+article {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    background-color: #fafafa;
 }
 
-div{
-    height: 300px;
-    width: 300px;
-    background-color: red;
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    background: linear-gradient(#cccccc, #eeeeee);
 }
