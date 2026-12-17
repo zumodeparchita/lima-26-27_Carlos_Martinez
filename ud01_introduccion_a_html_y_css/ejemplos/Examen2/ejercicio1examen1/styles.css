@@ -59,14 +59,16 @@ select {
 
 input:required:invalid {
     border: 1px solid red;
+    outline: none;
 }
 
 input:required:valid {
     border: 1px solid green;
+    outline: none;
 }
 
 input:optional:focus{
-    border: 1px solid orange;
+    outline: 1px solid orange;
 }
 
 .botones {

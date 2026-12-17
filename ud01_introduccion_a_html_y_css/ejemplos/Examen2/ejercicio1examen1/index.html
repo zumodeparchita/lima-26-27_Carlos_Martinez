@@ -1,4 +1,4 @@
-git <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -16,7 +16,7 @@ git <!DOCTYPE html>
         <form action="#" method="post">
             <label for="name">Nombre: </label>
         
-            <input type="text" name="nombre" id="name" placeholder="Introduce tu nombre completo" required>
+            <input type="text" name="nombre" id="name" placeholder="Introduce tu nombre completo" pattern="[A-Za-z ]+" required>
             <br>
             <label for="email">Correo Electrónico: </label>
         
@@ -24,7 +24,7 @@ git <!DOCTYPE html>
             <br>
             <label for="dorsal">Dorsal: </label>
         
-            <input type="number" name="dorsal" id="dorsal" placeholder="Entre 0 y 999" pattern="[0123456789]{3}" min="000" max="999" required>
+            <input type="number" name="dorsal" id="dorsal" placeholder="Entre 0 y 999" pattern="[0-9]{3}" min="0" max="999" required>
             <br>
             <label for="list">Categoría: </label>
         

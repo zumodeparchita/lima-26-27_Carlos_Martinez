@@ -1,0 +1,42 @@
+nav > ul{
+    background-color: rgb(51 51 51);
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    
+    gap: 1em;
+}
+nav > ul > li{
+    position: relative;
+}
+nav > ul > li > ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    list-style: none;
+    min-width: min-content;
+    width: 120%;
+    background-color: rgb(51 51 51);
+}
+nav > ul > li > ul >li:hover{
+    background-color: darkgrey;
+}
+nav ul ul{
+    padding: 0;
+}
+nav > ul > li:hover > ul{
+    display: block;
+}
+nav > ul > li:hover:not(.inicio){
+    background-color: grey;
+}
+
+.inicio{
+    background-color: rgb(4 170 109);
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 0.5em 1em;
+}
