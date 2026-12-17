@@ -1,0 +1,81 @@
+body{
+    margin: 0;
+}
+.cabecera{
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    font-size: 1.7rem;
+    padding: 0.8em;
+    margin: 0;
+}
+.cabecera p{
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    margin: 0;
+}
+.menu{
+    position: sticky;
+    top: 0;
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: cornflowerblue;
+    margin: 0;
+    list-style: none;
+    
+}
+
+.menu ul li {
+    padding: 0.5em 1em;
+}
+.menu ul li a{
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+.menu > ul > li > ul{
+    display: none;
+}
+.menu > ul > li:hover{
+    display: flex;
+    flex-direction: column;
+}
+
+.contenido{
+    margin: 0 auto;
+    width: 60%;
+}
+.imagen-principal{
+    float: left;
+    padding-right: 1em;
+}
+article .imagen{
+    height: 400px;
+}
+.imagen-secundaria{
+    float: right;
+    padding-left: 1em;
+}
+article h2{
+    border-top: 1px solid grey;
+    padding-top: 1em;
+}
+.entradilla{
+    clear: both;
+}
+
+.pie{
+    clear: both;
+    background-color: darkblue;
+    margin: 0;
+    text-align: center;
+}
+.pie p {
+color: white;   
+margin: 0; 
+}
+
+

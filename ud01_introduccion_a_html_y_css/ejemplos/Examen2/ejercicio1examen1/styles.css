@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: url(ejer1/fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+}
+
+h1 {
+    color: white;
+    margin-top: 2em;
+}
+
+div:not(.botones) {
+    height: 800px;
+    width: 600px;
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 0 auto;
+    margin-top: calc(calc(100vh - 800px)/2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+form {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+label {
+    color: white;
+    margin-top: 1em;
+}
+
+input {
+    width: 100%;
+    padding: 0.8em;
+    background-color: rgba(85, 83, 83, 0.7);
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+select {
+    width: 100%;
+    padding: 0.8em;
+    background-color: rgba(85, 83, 83, 0.7);
+    border: 1px solid grey;
+    border-radius: 5px;
+    color: white;
+}
+
+input:required:invalid {
+    border: 1px solid red;
+}
+
+input:required:valid {
+    border: 1px solid green;
+}
+
+input:optional:focus{
+    border: 1px solid orange;
+}
+
+.botones {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.cancelar {
+    padding: 0.8em 1.2em;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 1px solid grey;
+    color: white;
+    border-radius: 2em;
+    font-size: 1.1rem;
+}
+.enviar {
+    padding: 0.8em 1.2em;
+    background-color: orange;
+    border: 1px solid black;
+    color: black;
+    border-radius: 2em;
+    font-size: 1.1rem;
+}

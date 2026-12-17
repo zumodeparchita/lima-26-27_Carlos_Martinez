@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen 1 UD2 Lima</title>
+    <meta name="description" content="Examen 1 | Ejercicio 1 | UD 2 | Lima">
+    <meta name="author" content="Carlos Martinez">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div>
+        <h1>Registro de corredores: </h1>
+        <form action="#" method="post">
+            <label for="name">Nombre: </label>
+        
+            <input type="text" name="nombre" id="name" placeholder="Introduce tu nombre completo" required>
+            <br>
+            <label for="email">Correo Electrónico: </label>
+        
+            <input type="email" name="correo" id="email" placeholder="nombre@ejemplo.com">
+            <br>
+            <label for="dorsal">Dorsal: </label>
+        
+            <input type="number" name="dorsal" id="dorsal" placeholder="Entre 0 y 999" pattern="[0123456789]{3}" min="000" max="999" required>
+            <br>
+            <label for="list">Categoría: </label>
+        
+            <select name="lista" id="list">
+                <option value="default">Selecciona una categoría</option>
+                <option value="infantil">Infantil</option>
+                <option value="junior">Junior</option>
+                <option value="senior">Senior</option>
+            </select>
+            <br>
+            <div class="botones">
+                <button class="cancelar" type="reset">Cancelar</button>
+                <button class="enviar" type="submit">Enviar</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
