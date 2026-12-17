@@ -1,0 +1,50 @@
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+
+}
+
+figure {
+    min-height: 180px;
+    min-width: 180px;
+    flex: 1;
+
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin: 0;
+    box-shadow: 0.25rem 0.25rem 0.5rem #333;
+    position: relative;
+}
+
+figure:hover img {
+    transform: scale(1.1);
+    transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transition-duration: 2s;
+}
+
+figure:hover figcaption {
+    background-color: rgba(0, 0, 0, 0.7);
+
+}
+
+figcaption {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;            
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    padding: 0.25rem 0.5rem;
+    background-color: rgba(0, 0, 0, 0.3);
+
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
