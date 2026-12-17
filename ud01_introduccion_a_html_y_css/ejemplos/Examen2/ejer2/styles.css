@@ -21,28 +21,49 @@ body{
 .menu ul{
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 40px;
     background-color: cornflowerblue;
     margin: 0;
     list-style: none;
-    
 }
 
 .menu ul li {
     padding: 0.5em 1em;
 }
-.menu ul li a{
+.menu ul a{
     display: block;
     text-decoration: none;
     color: white;
 }
-.menu > ul > li > ul{
+
+.menu > ul > li{
+    position: relative;
+} 
+.menu > ul > li > ul {
     display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
 }
-.menu > ul > li:hover{
-    display: flex;
-    flex-direction: column;
+.menu > ul > li:hover > ul{
+    display: block;
+} 
+
+.menu > ul > li > ul > li {
+    position: relative;
 }
+.menu > ul > li > ul > li > ul {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+}
+.menu > ul > li > ul > li:hover > ul {
+    display: block;
+
+}
+
 
 .contenido{
     margin: 0 auto;
@@ -51,6 +72,7 @@ body{
 .imagen-principal{
     float: left;
     padding-right: 1em;
+
 }
 article .imagen{
     height: 400px;
