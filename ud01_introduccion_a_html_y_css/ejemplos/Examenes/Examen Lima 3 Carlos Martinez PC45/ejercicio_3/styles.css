@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+table {
+    width: 95%;
+    margin: 0 auto;
+}
+
+thead {
+    background-color: rgb(27, 27, 27);
+    color: white;
+}
+
+thead th {
+    font-size: 0.8rem;
+    padding: 1em;
+}
+
+tbody th {
+    height: 125px;
+    width: 250px;
+}
+
+th img {
+    height: 80px;
+}
+
+th .natgeo {
+    height: 35px;
+}
+
+tbody tr:nth-child(1n) th {
+    background-color: darkslateblue;
+}
+
+tbody td {
+    background: url(reloj.png);
+    background-size: 1em;
+    background-repeat: no-repeat;
+    background-position: 10px 45px;
+    padding: 2em;
+    border-radius: 10px;
+}
+
+
+tbody tr:nth-child(1) td:nth-child(2) {
+    background-color: cadetblue;
+    color: rgb(37, 64, 65);
+}
+
+tbody tr:nth-child(1) td:nth-child(2):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(1) td:nth-child(3) {
+    background-color: rgb(99, 187, 128);
+    color: rgb(57, 107, 74);
+}
+
+tbody tr:nth-child(1) td:nth-child(3):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(1) td:nth-child(4) {
+    background-color: rgb(192, 161, 192);
+    color: rgb(102, 81, 102);
+}
+
+tbody tr:nth-child(1) td:nth-child(4):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(2) td:nth-child(2) {
+    background-color: rgb(255, 217, 146);
+    color: rgb(153, 130, 86);
+}
+
+tbody tr:nth-child(2) td:nth-child(2):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(2) td:nth-child(3) {
+    background-color: cadetblue;
+    color: rgb(37, 64, 65);
+}
+
+tbody tr:nth-child(2) td:nth-child(3):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(2) td:nth-child(4) {
+    background-color: rgb(192, 161, 192);
+    color: rgb(102, 81, 102);
+}
+
+tbody tr:nth-child(2) td:nth-child(4):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(2) td:nth-child(5) {
+    background-color: rgb(99, 187, 128);
+    color: rgb(57, 107, 74);
+}
+
+tbody tr:nth-child(2) td:nth-child(5):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(3) td:nth-child(2) {
+    background-color: rgb(99, 187, 128);
+    color: rgb(57, 107, 74);
+}
+
+tbody tr:nth-child(3) td:nth-child(2):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(3) td:nth-child(3) {
+    background-color: rgb(255, 217, 146);
+    color: rgb(153, 130, 86);
+}
+
+tbody tr:nth-child(3) td:nth-child(3):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tbody tr:nth-child(3) td:nth-child(4) {
+    background-color: cadetblue;
+    color: rgb(37, 64, 65);
+}
+
+tbody tr:nth-child(3) td:nth-child(4):hover {
+    background-color: white;
+    outline: 1px solid black;
+}
+
+tfoot td {
+    background-color: aliceblue;
+    padding: 0.8em 0.5em;
+}
+
+.todo-publico {
+    padding: 0.2em 0.5em;
+    background-color: rgb(43, 128, 43);
+    color: white;
+    border-radius: 5px;
+}
+
+.mayores-7 {
+    padding: 0.2em 0.5em;
+    background-color: orange;
+    color: black;
+    border-radius: 5px;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen 3 Lima</title>
+    <meta name="author" content="Carlos Martinez">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Programación de televisión - Miércoles</h1>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2" scope="col">Cadena</th>
+                <th colspan="4" scope="colgroup">Tarde</th>
+                <th colspan="2" scope="colgroup">Noche</th>
+            </tr>
+            <tr>
+                <th scope="col">17:30</th>
+                <th scope="col">18:00</th>
+                <th scope="col">18:30</th>
+                <th scope="col">19:00</th>
+                <th scope="col">19:30</th>
+                <th scope="col">20:00</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row"><img src="bbcone.png" class="bbc"></th>
+                <td colspan="2">17:30 <br> Actualidad internacional</td>
+                <td colspan="2">18:30 <br> <span class="todo-publico">TP</span> Espacio natural</td>
+                <td colspan="2">19:00 <br> Historias de cada día</td>
+            </tr>
+            <tr>
+                <th scope="row"><img src="cnn.svg" class="cnn"></th>
+                <td>17:30 <br> Resumen informativo</td>
+                <td colspan="2">18:00 <br> Panorama económico</td>
+                <td colspan="2">19:00 <br> Noticias de la <abbr title="Organización de las Naciones Unidas">ONU</abbr>
+                </td>
+                <td>20:00 <br> Entrevistas</td>
+            </tr>
+            <tr>
+                <th scope="row"><img src="nationalgeografic.png" class="natgeo"></th>
+                <td colspan="3">17:30 <br> <span class="todo-publico">TP</span> La vida en los oceanos</td>
+                <td>19:00 <br> <span class="mayores-7">7</span> Mundo animal</td>
+                <td colspan="2">19:30 <br>Explorando el planeta</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="7"><b>Clasificación:</b> <span class="todo-publico">TP</span> Todos los públicos <span
+                        class="mayores-7">7</span> Mayores de 7 años</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>

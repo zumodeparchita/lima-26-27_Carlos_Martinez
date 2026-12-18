@@ -1,0 +1,272 @@
+/* =====================================
+           ESTILOS GENERALES
+        ===================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #263445;
+            background-color: #f3f5f8;
+        }
+
+        body {
+            margin: 0;
+            position: relative;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        /* =====================================
+           CABECERA
+        ===================================== */
+
+        header {
+            background-color: #24364b;
+            color: white;
+            padding: 22px 35px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #63c5da;
+        }
+
+        .header-info {
+            font-size: 14px;
+            color: #dce5ed;
+        }
+
+        /* =====================================
+           MENÚ DE NAVEGACIÓN
+        ===================================== */
+
+        .navigation {
+            background-color: #ffffff;
+            border-bottom: 1px solid #dce2e9;
+            padding: 15px 25px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            float: left;
+            position: absolute;
+            top: 75px;
+            left: 0;
+            bottom: 65px;
+            width: 10%;
+            min-width: 10%;
+        }
+
+        .navigation ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navigation li {
+            padding: 12px 15px;
+            border-bottom: 1px solid #edf0f3;
+        }
+
+        .navigation a {
+            font-size: 15px;
+            font-weight: bold;
+            color: #35485e;
+        }
+
+        .navigation a:hover {
+            color: #087e9b;
+        }
+
+        /* =====================================
+           ESTRUCTURA PRINCIPAL
+        ===================================== */
+
+        .page-layout {
+            padding: 25px;
+            margin-left: 10%;
+        }
+
+        .content {
+            min-width: 0;
+        }
+
+        .section-heading {
+            margin-bottom: 25px;
+        }
+
+        .section-heading h1 {
+            font-size: 27px;
+            margin: 0 0 8px;
+            color: #24364b;
+        }
+
+        .section-heading p {
+            color: #758397;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* =====================================
+           CATÁLOGO DE PRODUCTOS
+        ===================================== */
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        /* =====================================
+           TARJETA DE PRODUCTO
+        ===================================== */
+
+        .product-card {
+            background-color: white;
+            border: 1px solid #e0e5eb;
+            border-radius: 10px;
+            width: 250px;
+            padding: 15px;
+            position: relative;
+            margin-right: 5%;
+        }
+
+        .product-image {
+            background-color: #f0f3f6;
+            border-radius: 7px;
+            height: 165px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+            position: absolute;
+            top: 0;
+            left: 105%;
+            flex-direction: column;
+        }
+
+        .product-actions button {
+            border: 1px solid #dce2e9;
+            background-color: white;
+            color: #526276;
+            padding: 8px 10px;
+            border-radius: 100%;
+            font-size: 13px;
+        }
+
+        .product-actions button:hover {
+            background-color: #edf5f8;
+        }
+
+        .product-name {
+            font-size: 16px;
+            margin: 0 0 8px;
+            color: #26394e;
+        }
+
+        .product-description {
+            font-size: 13px;
+            color: #7b8795;
+            line-height: 1.5;
+            min-height: 39px;
+            margin: 0 0 12px;
+        }
+
+        .product-price {
+            font-size: 21px;
+            font-weight: bold;
+            color: #087e9b;
+            margin-bottom: 12px;
+        }
+
+        .buy-button {
+            display: block;
+            width: 100%;
+            border: none;
+            background-color: #087e9b;
+            color: white;
+            padding: 11px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .buy-button:hover {
+            background-color: #06677e;
+        }
+
+        /* =====================================
+           PIE DE PÁGINA
+        ===================================== */
+
+        footer {
+            background-color: #24364b;
+            color: #dce5ed;
+            text-align: center;
+            padding: 25px;
+    
+            font-size: 13px;
+        }
+
+        /* =====================================
+           BOTONES DE DESPLAZAMIENTO
+        ===================================== */
+
+        .scroll-controls {
+            /* Pendiente de posicionamiento y estilizado */
+            position: fixed;
+            bottom: 50px;
+            right: 25px;
+        }
+        .scroll-controls a:hover{
+            background-color: #53bcd6;
+        }
+
+        .scroll-controls a {
+            border: none;
+            background-color: #7ac2d4;
+            color: white;
+            padding: 12px 16px;
+            font-size: 16px;
+            border-radius: 7px;
+            text-decoration: none;
+            text-align: center;
+            display: block;
+            border-radius: 50%;
+            margin-top: 1em;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
